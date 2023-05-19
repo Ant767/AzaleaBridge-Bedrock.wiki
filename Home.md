@@ -1,0 +1,1 @@
+Welcome to the Azalea Bridge Bedrock wiki! Get help here and maybe see some interesting features that might be hard to use.
